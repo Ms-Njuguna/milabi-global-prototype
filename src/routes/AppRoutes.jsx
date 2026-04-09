@@ -1,4 +1,4 @@
-import Homepage from "../pages/Homepage"
+import Homepage from "../pages/Home"
 
 export const AppRoutes = [
     { path: "/", element: <Homepage />},
