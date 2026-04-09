@@ -1,11 +1,8 @@
+import { useRoutes } from "react-router-dom";
+import { AppRoutes } from "./routes/AppRoutes"
+
 function App() {
-  return (
-    <>
-      <h1 class="text-3xl font-bold underline">
-        Welcome to Milabi Global!
-      </h1>
-    </>
-  )
+  return useRoutes(AppRoutes)
 }
 
 export default App
